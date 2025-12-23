@@ -1,0 +1,83 @@
+.container {
+    display: block;
+    margin: 0px auto;
+    text-align: center;
+    width: 500px;
+}
+
+.hed {
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-style: italic;
+}
+
+.mid-div {
+    margin-top: 20px;
+}
+
+#taskInput {
+    font-size: 15px;
+    padding-left: 30px;
+    background-color: orange;
+    border: none;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+#taskInput:hover {
+    background-color: rgb(209, 209, 6);
+    cursor: text;
+}
+
+#add-btn {
+    font-size: 15px;
+    padding: 5px 10px;
+    background-color: rgb(8, 243, 8);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 20px;
+    font-weight: 600;
+}
+
+
+#add-btn:hover {
+    background-color: rgb(12, 136, 12);
+    color: white;
+}
+
+
+#del-btn {
+    font-size: 15px;
+    padding: 5px 10px;
+    background-color: rgb(248, 8, 8);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+#del-btn:hover {
+    background-color: rgb(179, 8, 8);
+    color: white;
+}
+
+#taskList li {
+    font-size: medium;
+    font-weight: 600;
+    margin-top: 5px;
+    font-size: 20px;
+    list-style-position: inside;
+    font-family: Arial, sans-serif;
+}
+
+#taskList li button {
+    background-color: gray;
+    border: none;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: move;
+    color: orange;
+    margin-left: 10px;
+}
